@@ -40,11 +40,11 @@ block contenido
                             option(value="1") No encontrado
 
             if errores
-                div(class="max-w-md mx-auto mb-5")
+                div(class="max-w-md mx-auto m-3")
                     each error in errores
                         p.bg-red-600.text-white.uppercase.text-xs.text-center.p-2.mb-1.font-bold.rounded-md= error.msg
             if exito
-                div(class="max-w-md mx-auto my-5 alert-success")
+                div(class="max-w-md mx-auto my-3 alert-success")
                     div(class="bg-emerald-500 text-white uppercase text-xs text-center p-3 mb-1 font-black rounded-md shadow-lg flex items-center justify-center gap-2 animate-bounce")
                         svg(xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor")
                             path(fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd")
