@@ -120,7 +120,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const articulo = resultado[0]
 
                 inputDescripcion.value = articulo.NOMBRE
-
+                inputCodigo.value = articulo.CLAVE_PRINCIPAL
                 inputDescripcion.classList.add(
                     'text-gray-700',
                     'bg-green-50'
@@ -350,9 +350,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
             inputCodigo.value = codigo
 
-            const encontrado = await buscarArticulo(codigo)
+            const consulta = buscarArticulo(codigo)
+            const busquedaEscaner = idBusqueda
 
-            if (inputCodigo.value.trim() !== codigo) return
+            const encontrado = await consulta
+
+            if (busquedaEscaner !== idBusqueda) return
 
             if (encontrado) {
 
